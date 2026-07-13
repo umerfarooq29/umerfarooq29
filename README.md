@@ -77,8 +77,8 @@ Responsive online shopping interface with clean design.
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: www.linkedin.com/in/umerfarooq29
-- 🌍 Portfolio: *(Add your portfolio link here)*
-- 📧 Email: *(Add your email here)*
+- 🌍 Portfolio: *(https://umerportfolio2-0.vercel.app/)*
+- 📧 Email: *(uf292009@gmail.com)*
 
 ---
 
